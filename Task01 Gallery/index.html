@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <h1>Image Gallery</h1>
+</header>
+
+<div class="filters">
+  <button class="filter-btn active" data-filter="all">All</button>
+  <button class="filter-btn" data-filter="landscape">Landscape</button>
+  <button class="filter-btn" data-filter="architecture">Architecture</button>
+</div>
+
+<main class="gallery" id="gallery">
+  <div class="gallery-item" data-category="landscape">
+    <img src="https://picsum.photos/id/15/500/500" alt="Photo 1">
+  </div>
+  <div class="gallery-item" data-category="architecture">
+    <img src="https://picsum.photos/id/1040/500/500" alt="Photo 2">
+  </div>
+  <div class="gallery-item" data-category="landscape">
+    <img src="https://picsum.photos/id/28/500/500" alt="Photo 3">
+  </div>
+  <div class="gallery-item" data-category="architecture">
+    <img src="https://picsum.photos/id/1076/500/500" alt="Photo 4">
+  </div>
+  <div class="gallery-item" data-category="landscape">
+    <img src="https://picsum.photos/id/110/500/500" alt="Photo 5">
+  </div>
+  <div class="gallery-item" data-category="architecture">
+    <img src="https://picsum.photos/id/1073/500/500" alt="Photo 6">
+  </div>
+</main>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <span class="close-btn" id="closeBtn">&times;</span>
+  <span class="prev-btn" id="prevBtn">&#10094;</span>
+  <img id="lightbox-img" src="" alt="">
+  <span class="next-btn" id="nextBtn">&#10095;</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
